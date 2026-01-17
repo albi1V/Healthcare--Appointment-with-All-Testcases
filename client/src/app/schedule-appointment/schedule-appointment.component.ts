@@ -51,7 +51,7 @@ export class ScheduleAppointmentComponent implements OnInit {
     this.itemForm = this.formBuilder.group({
       patientId: ['', Validators.required],
       doctorId: ['', Validators.required],
-      doctorName: ['', Validators.required],   // ✅ NEW
+     // doctorName: ['', Validators.required],   // ✅ NEW
       date: ['', Validators.required],         // ✅ NEW
       time: ['', Validators.required]          // selected 15-min slot
     });
